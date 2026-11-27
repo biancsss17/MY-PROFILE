@@ -129,80 +129,79 @@
 <!-- Section Header -->
 <div class="text-center mb-16">
 <div class="inline-block px-3.5 py-1 rounded-full bg-orange-600/10 border border-orange-500/30 text-[#FF5E00] text-xs font-semibold uppercase tracking-wider mb-2">Work Experience</div>
-<h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">Professional History</h2>
+<h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">Personal History</h2>
 <div class="w-12 h-1 bg-[#FF5E00] mx-auto mt-3 rounded-full shadow-[0_0_10px_#FF5E00]"></div>
 </div>
 <!-- Experience Cards Grid -->
 <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-<!-- Role 1: Digiprime Inc -->
-<div class="bg-[#111116] border border-orange-500/40 rounded-2xl p-8 hover:border-orange-500 hover:shadow-[0_0_30px_rgba(255,94,0,0.25)] transition-all duration-300 flex flex-col">
+<!-- Role 1: AI-Assisted Web & System Developer -->
+<div class="md:col-span-2 bg-[#111116] border border-orange-500/50 rounded-2xl p-8 hover:border-orange-500 hover:shadow-[0_0_30px_rgba(255,94,0,0.25)] transition-all duration-300 flex flex-col">
 <div class="flex items-start justify-between gap-4 mb-4">
 <div>
-<span class="px-3 py-1 rounded-full text-xs font-semibold bg-[#FF5E00]/15 text-[#FF5E00] border border-[#FF5E00]/30">Jan 2026 – May 2026</span>
-<h3 class="text-xl font-bold text-white mt-2">On-the-Job Trainee — Developer &amp; SQA</h3>
-<p class="text-sm text-gray-400 font-medium">Digiprime, Inc. • Developer Department &amp; SQA</p>
+<span class="px-3 py-1 rounded-full text-xs font-semibold bg-[#FF5E00]/15 text-[#FF5E00] border border-[#FF5E00]/30">September 2026 – Present</span>
+<h3 class="text-xl font-bold text-white mt-2">AI-Assisted Web &amp; System Developer</h3>
+<p class="text-sm text-gray-400 font-medium">Independent Projects • Laravel, OpenAI Codex &amp; Google Stitch</p>
 </div>
 <div class="w-12 h-12 rounded-xl bg-black/40 border border-white/10 flex items-center justify-center text-[#FF5E00] text-xl shrink-0">
-<i class="fa-solid fa-code-branch"></i>
+<i class="fa-solid fa-robot"></i>
 </div>
 </div>
 <ul class="space-y-2.5 text-xs sm:text-sm text-gray-300 leading-relaxed">
-<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span class="">Contributed to ERP software enhancement, feature implementation, and backend integration.</span></li>
-<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span class="">Executed server maintenance routines, database query optimizations, and data integrity checks.</span></li>
-<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span class="">Delivered dedicated BriQ ERP real-time chat support resolving client technical workflows and issue tickets.</span></li>
-<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span class="">Conducted rigorous SQA testing: manual test execution, regression suites, edge-case validation, and bug documentation.</span></li>
+<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span>Built and deployed three Laravel web applications to Render and Railway, using OpenAI Codex to accelerate prototyping, debugging, and release.</span></li>
+<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span>Engineered full-stack features across frontend, backend, and database layers, including sales, inventory, purchase orders, expense tracking, employee reimbursements, and reporting modules.</span></li>
+<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span>Implemented QR-based visitor check-in/check-out, emergency notifications, and role-based access control.</span></li>
+<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span>Designed interface concepts and page layouts with Google Stitch to speed up UI/UX decisions.</span></li>
+<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span>Tested, debugged, and refined application functionality against requirements and user feedback.</span></li>
 </ul>
 </div>
-<!-- Role 2: Freelance Graphic Designer -->
+<!-- Role 2: Digiprime Inc -->
 <div class="bg-[#111116] border border-[#212126]/60 rounded-2xl p-8 hover:border-orange-500/50 hover:shadow-[0_0_20px_rgba(255,94,0,0.15)] transition-all duration-300 flex flex-col">
-<div class="flex items-start justify-between gap-4 mb-4">
-<div>
-<span class="px-3 py-1 rounded-full text-xs font-semibold bg-gray-800 text-gray-300 border border-gray-700">2014 – 2026</span>
-<h3 class="text-xl font-bold text-white mt-2">Freelance Graphic Designer</h3>
-<p class="text-sm text-gray-400 font-medium">Self-Employed • Digital &amp; Print Media</p>
-</div>
-<div class="w-12 h-12 rounded-xl bg-black/40 border border-white/10 flex items-center justify-center text-orange-400 text-xl shrink-0">
-<i class="fa-solid fa-bezier-curve"></i>
-</div>
-</div>
+<div class="flex items-start justify-between gap-4 mb-4"><div>
+<span class="px-3 py-1 rounded-full text-xs font-semibold bg-gray-800 text-gray-300 border border-gray-700">February 2026 – May 2026</span>
+<h3 class="text-xl font-bold text-white mt-2">On-the-Job Trainee, Developer Department</h3>
+<p class="text-sm text-gray-400 font-medium">Digiprime, Inc.</p>
+</div><div class="w-12 h-12 rounded-xl bg-black/40 border border-white/10 flex items-center justify-center text-orange-400 text-xl shrink-0"><i class="fa-solid fa-code-branch"></i></div></div>
 <ul class="space-y-2.5 text-xs sm:text-sm text-gray-300 leading-relaxed">
-<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span class="">Designed posters, banners, and vector graphics using Adobe Photoshop and Canva.</span></li>
-</ul>
-</div>
-<!-- Role 3: Freelance Video Editor -->
+<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span>Delivered new features and resolved issues in client ERP systems.</span></li>
+<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span>Restored and maintained servers during downtime to keep client systems running.</span></li>
+<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span>Supported clients on the BriQ ERP chat support team, guiding troubleshooting, navigation, and adoption of new modules.</span></li>
+<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span>Executed system tests as part of the Software Quality Assurance team to verify functionality and reliability.</span></li>
+<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span>Engaged directly with clients and professionals during fieldwork in a fast-paced environment.</span></li>
+</ul></div>
+<!-- Role 3: Graphic Designer -->
 <div class="bg-[#111116] border border-[#212126]/60 rounded-2xl p-8 hover:border-orange-500/50 hover:shadow-[0_0_20px_rgba(255,94,0,0.15)] transition-all duration-300 flex flex-col">
-<div class="flex items-start justify-between gap-4 mb-4">
-<div>
-<span class="px-3 py-1 rounded-full text-xs font-semibold bg-gray-800 text-gray-300 border border-gray-700">2015 – 2026</span>
-<h3 class="text-xl font-bold text-white mt-2">Freelance Video Editor</h3>
-<p class="text-sm text-gray-400 font-medium">Self-Employed • Commercial &amp; Event Media</p>
-</div>
-<div class="w-12 h-12 rounded-xl bg-black/40 border border-white/10 flex items-center justify-center text-orange-400 text-xl shrink-0">
-<i class="fa-solid fa-film"></i>
-</div>
-</div>
+<div class="flex items-start justify-between gap-4 mb-4"><div>
+<span class="px-3 py-1 rounded-full text-xs font-semibold bg-gray-800 text-gray-300 border border-gray-700">March 2014 – January 2025</span>
+<h3 class="text-xl font-bold text-white mt-2">Graphic Designer</h3><p class="text-sm text-gray-400 font-medium">Independent Projects • Digital &amp; Print Media</p>
+</div><div class="w-12 h-12 rounded-xl bg-black/40 border border-white/10 flex items-center justify-center text-orange-400 text-xl shrink-0"><i class="fa-solid fa-bezier-curve"></i></div></div>
 <ul class="space-y-2.5 text-xs sm:text-sm text-gray-300 leading-relaxed">
-<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span class="">Edited cinematic trailers, product explainers, and long-form video content using Adobe Premiere Pro, CapCut, and ProShow.</span></li>
-<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span class="">Synthesized audio scoring, multi-cam synchronization, and visual effects tailored for social streaming platforms.</span></li>
-</ul>
-</div>
-<!-- Role 4: Tagum City Hall -->
+<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span>Designed social media posts, posters, banners, and promotional materials in Adobe Photoshop for community organizations.</span></li>
+<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span>Retouched and enhanced images through color correction, background removal, and photo manipulation.</span></li>
+<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span>Maintained consistent branding, typography, and layout using composition, color theory, and visual hierarchy.</span></li>
+<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span>Coordinated revisions with requesters and delivered final designs on schedule.</span></li>
+</ul></div>
+<!-- Role 4: Video Editor -->
 <div class="bg-[#111116] border border-[#212126]/60 rounded-2xl p-8 hover:border-orange-500/50 hover:shadow-[0_0_20px_rgba(255,94,0,0.15)] transition-all duration-300 flex flex-col">
-<div class="flex items-start justify-between gap-4 mb-4">
-<div>
-<span class="px-3 py-1 rounded-full text-xs font-semibold bg-gray-800 text-gray-300 border border-gray-700">2016</span>
-<h3 class="text-xl font-bold text-white mt-2">Work Immersion Trainee</h3>
-<p class="text-sm text-gray-400 font-medium">Tagum City Hall — City Engineering Office</p>
-</div>
-<div class="w-12 h-12 rounded-xl bg-black/40 border border-white/10 flex items-center justify-center text-orange-400 text-xl shrink-0">
-<i class="fa-solid fa-building-columns"></i>
-</div>
-</div>
+<div class="flex items-start justify-between gap-4 mb-4"><div>
+<span class="px-3 py-1 rounded-full text-xs font-semibold bg-gray-800 text-gray-300 border border-gray-700">June 2015 – January 2025</span>
+<h3 class="text-xl font-bold text-white mt-2">Video Editor</h3><p class="text-sm text-gray-400 font-medium">Independent Projects • Event &amp; Community Media</p>
+</div><div class="w-12 h-12 rounded-xl bg-black/40 border border-white/10 flex items-center justify-center text-orange-400 text-xl shrink-0"><i class="fa-solid fa-film"></i></div></div>
 <ul class="space-y-2.5 text-xs sm:text-sm text-gray-300 leading-relaxed">
-<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span class="">Handled technical document encoding, digital filing, and archiving for engineering infrastructure blueprints.</span></li>
-<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span class="">Assisted administrative engineers with database records, project logs, and official inter-office reporting.</span></li>
-</ul>
-</div>
+<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span>Produced event videos, photo slideshows, and anniversary presentations for church, family, friends, and community groups.</span></li>
+<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span>Enhanced footage through cutting, transitions, text overlays, audio synchronization, color adjustment, and visual effects.</span></li>
+<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span>Adapted content into multiple formats and aspect ratios for social and digital platforms.</span></li>
+<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span>Delivered requested projects within agreed deadlines over nine-plus years of part-time work.</span></li>
+</ul></div>
+<!-- Role 5: Tagum City Hall -->
+<div class="bg-[#111116] border border-[#212126]/60 rounded-2xl p-8 hover:border-orange-500/50 hover:shadow-[0_0_20px_rgba(255,94,0,0.15)] transition-all duration-300 flex flex-col">
+<div class="flex items-start justify-between gap-4 mb-4"><div>
+<span class="px-3 py-1 rounded-full text-xs font-semibold bg-gray-800 text-gray-300 border border-gray-700">February 2016</span>
+<h3 class="text-xl font-bold text-white mt-2">Work Immersion</h3><p class="text-sm text-gray-400 font-medium">City Engineering Office • Tagum City Hall</p>
+</div><div class="w-12 h-12 rounded-xl bg-black/40 border border-white/10 flex items-center justify-center text-orange-400 text-xl shrink-0"><i class="fa-solid fa-building-columns"></i></div></div>
+<ul class="space-y-2.5 text-xs sm:text-sm text-gray-300 leading-relaxed">
+<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span>Encoded and verified documents and project records for accuracy and completeness.</span></li>
+<li class="flex items-start gap-2"><i class="fa-solid fa-check text-[#FF5E00] mt-1 text-xs"></i><span>Organized digital and physical records for fast retrieval while safeguarding confidential information.</span></li>
+</ul></div>
 </div>
 </div>
 </section>
