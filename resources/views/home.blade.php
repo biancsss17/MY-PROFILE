@@ -363,6 +363,29 @@
 <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#FF5E00]"><i class="fa-solid fa-check-circle"></i> Created Logo Collection</span>
 </div>
 </article>
+<!-- Project 6: PROMO Video Editing -->
+<article class="bg-[#111116]/95 border border-orange-500/40 rounded-3xl p-7 flex flex-col hover:border-orange-500 hover:shadow-[0_0_30px_rgba(255,94,0,0.25)] transition-all duration-300 group relative overflow-hidden">
+<div class="relative w-full h-48 rounded-xl overflow-hidden mb-5 bg-black border border-gray-800 group-hover:border-orange-500/50 transition-colors">
+<video class="w-full h-full object-cover" controls preload="metadata" playsinline aria-label="PROMO video edited by Bianca Vanessa Salada">
+<source src="{{ asset('videos/promo.mp4') }}" type="video/mp4">
+Your browser does not support the video tag.
+</video>
+</div>
+<div class="flex items-center gap-2 mb-2">
+<span class="px-2.5 py-0.5 rounded-full text-[10px] font-semibold uppercase bg-[#FF5E00] text-white">Video Editing</span>
+<span class="text-xs text-gray-400">2025</span>
+</div>
+<h3 class="text-lg font-bold text-white mb-2 group-hover:text-orange-400 transition-colors">PROMO Video</h3>
+<p class="text-xs text-gray-300 leading-relaxed mb-4 flex-1">A promotional video edited with paced cuts, visual transitions, music synchronization, and polished presentation for digital sharing.</p>
+<div class="flex flex-wrap gap-1.5 mb-5">
+<span class="px-2 py-0.5 rounded bg-black/40 border border-gray-800 text-[11px] text-orange-400">Video Editing</span>
+<span class="px-2 py-0.5 rounded bg-black/40 border border-gray-800 text-[11px] text-orange-400">Transitions</span>
+<span class="px-2 py-0.5 rounded bg-black/40 border border-gray-800 text-[11px] text-orange-400">Audio Sync</span>
+</div>
+<div class="mt-auto">
+<span class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#FF5E00]"><i class="fa-solid fa-check-circle"></i> Edited Promotional Video</span>
+</div>
+</article>
 </div>
 </div></section>
 <!-- END: ProjectsSection -->
