@@ -337,7 +337,7 @@
 </article>
 <!-- Project 5: Logo Design & Branding -->
 <article class="bg-[#111116]/95 border border-orange-500/40 rounded-3xl p-7 flex flex-col hover:border-orange-500 hover:shadow-[0_0_30px_rgba(255,94,0,0.25)] transition-all duration-300 group relative overflow-hidden">
-<div class="grid grid-cols-3 gap-2 w-full h-48 rounded-xl overflow-hidden mb-5 bg-[#1a1a22] border border-gray-800 p-2 group-hover:border-orange-500/50 transition-colors">
+<div class="grid grid-cols-4 gap-2 w-full h-48 rounded-xl overflow-hidden mb-5 bg-[#1a1a22] border border-gray-800 p-2 group-hover:border-orange-500/50 transition-colors">
 <a class="overflow-hidden rounded-lg" href="https://raw.githubusercontent.com/biancsss17/MY-PROFILE/main/public/tagum-city-eagles-logo.png" target="_blank" rel="noopener noreferrer" aria-label="Open Tagum City Eagles Club logo">
 <img alt="Tagum City Eagles Club logo created by Bianca Vanessa Salada" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://raw.githubusercontent.com/biancsss17/MY-PROFILE/main/public/tagum-city-eagles-logo.png">
 </a>
@@ -346,6 +346,9 @@
 </a>
 <a class="overflow-hidden rounded-lg" href="https://raw.githubusercontent.com/biancsss17/MY-PROFILE/main/public/ubog-ni-ayat-anniversary-logo.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open Ubog Ni Ayat anniversary logo">
 <img alt="Ubog Ni Ayat 70th Founding Anniversary logo created by Bianca Vanessa Salada" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://raw.githubusercontent.com/biancsss17/MY-PROFILE/main/public/ubog-ni-ayat-anniversary-logo.jpg">
+</a>
+<a class="overflow-hidden rounded-lg" href="{{ asset('uecfi-lenten-camp-2024.jpg') }}" target="_blank" rel="noopener noreferrer" aria-label="Open UECFI Lenten Camp 2024 graphic">
+<img alt="UECFI Lenten Camp 2024 graphic created by Bianca Vanessa Salada" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="{{ asset('uecfi-lenten-camp-2024.jpg') }}">
 </a>
 </div>
 <div class="flex items-center gap-2 mb-2">
